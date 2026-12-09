@@ -1,0 +1,4 @@
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+.pro-slot45{color:inherit;font:inherit;line-height:inherit;width:100%;}.pro-vapor45{display:block}.pro-score45{display:grid;place-items:center;min-height:1.2em}.pro-cylinder45{width:100%;color:inherit;min-height:120px}.pro-cylinder-text45{color:var(--j-ink)!important;font-family:var(--uai-head)!important}
